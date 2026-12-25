@@ -86,3 +86,7 @@ Requer MySQL 8.0 ou superior. Criar triggers exige permissão de `SUPER` quando 
 │   ├── 04_procedures_triggers.sql
 │   └── fix_trigger_status_veiculo.sql
 └── queries/
+
+## Autor
+Geniedson Moura
+https://linkedin.com/in/geniedson
