@@ -14,7 +14,6 @@ Projeto de banco de dados relacional para uma locadora de veículos. Cobre model
 | Triggers | 9 |
 | Locações na base | 1.201 |
 
-Volume por tabela: `[rodar SELECT COUNT(*) em cada tabela e preencher]`.
 
 ## Modelo de dados
 
