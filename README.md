@@ -34,8 +34,8 @@ A tabela central é `LOCACAO`, ligada a cliente, veículo, funcionário e filiai
 As regras ficam em triggers e em uma procedure, para que valham independentemente da aplicação que grava os dados.
 
 - `SP_REGISTRAR_DEVOLUCAO`: registra a devolução, calcula dias realizados, encerra a locação e gera multa de atraso quando a devolução passa da data prevista.
-- Triggers em `LOCACAO`: validação de datas, controle de quilometragem e atualização do status do veículo. `[conferir a lista com SHOW TRIGGERS antes de publicar]`
-- Triggers em `MANUTENCAO`: `[descrever só depois de testar]`
+- Triggers em `LOCACAO`: validação de datas, controle de quilometragem e atualização do status do veículo. 
+- Triggers em `MANUTENCAO`: [a conferir]
 
 ## Análises de negócio
 
