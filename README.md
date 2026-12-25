@@ -77,3 +77,12 @@ Ao testar o trigger `TRG_LOCACAO_AU_STATUS_VEICULO`, encontrei um erro de lógic
 Requer MySQL 8.0 ou superior. Criar triggers exige permissão de `SUPER` quando o log binário está ativo, ou `log_bin_trust_function_creators = 1`.
 
 ## Estrutura do repositório
+├── README.md
+├── docs/diagrama-tabelas.svg
+├── sql/
+│   ├── 01_schema.sql
+│   ├── 02_dados.sql
+│   ├── 03_views.sql
+│   ├── 04_procedures_triggers.sql
+│   └── fix_trigger_status_veiculo.sql
+└── queries/
