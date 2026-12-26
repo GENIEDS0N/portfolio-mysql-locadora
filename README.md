@@ -65,7 +65,8 @@ Ao testar o trigger `TRG_LOCACAO_AU_STATUS_VEICULO`, encontrei um erro de lógic
 
 ## Limitações conhecidas
 
-- Identificamos uma oportnidade na trigger responsavel por lockar a disponibilidade do veículo. (por exemplo, há locações `ATIVA` com veículo `DISPONIVEL`).
+- A carga inicial dos dados não passou pelos triggers, então o status atual dos veículos não bate com as locações: há locações `ATIVA` cujo veículo está `DISPONIVEL`. Em um ambiente real, esse status seria acertado por um script de reconciliação.
+- Os triggers de `MANUTENCAO` ainda não foram testados.
 
 
 ## Como executar
