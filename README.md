@@ -35,7 +35,7 @@ As regras ficam em triggers e em uma procedure, para que valham independentement
 
 - `SP_REGISTRAR_DEVOLUCAO`: registra a devolução, calcula dias realizados, encerra a locação e gera multa de atraso quando a devolução passa da data prevista.
 - Triggers em `LOCACAO`: validação de datas, controle de quilometragem e atualização do status do veículo. 
-- Triggers em `MANUTENCAO`: [a conferir]
+
 
 ## Análises de negócio
 
@@ -65,8 +65,8 @@ Ao testar o trigger `TRG_LOCACAO_AU_STATUS_VEICULO`, encontrei um erro de lógic
 
 ## Limitações conhecidas
 
-- A carga inicial dos dados não passou pelos triggers, então o status atual dos veículos não bate com as locações ativas (por exemplo, há locações `ATIVA` com veículo `DISPONIVEL`).
-- `[incluir aqui outras limitações confirmadas]`
+- Identificamos uma oportnidade na trigger responsavel por lockar a disponibilidade do veículo. (por exemplo, há locações `ATIVA` com veículo `DISPONIVEL`).
+
 
 ## Como executar
 
@@ -77,7 +77,7 @@ Ao testar o trigger `TRG_LOCACAO_AU_STATUS_VEICULO`, encontrei um erro de lógic
 Requer MySQL 8.0 ou superior. Criar triggers exige permissão de `SUPER` quando o log binário está ativo, ou `log_bin_trust_function_creators = 1`.
 
 ## Estrutura do repositório
-├── README.md
+'''├── README.md
 ├── docs/diagrama-tabelas.svg
 ├── sql/
 │   ├── 01_schema.sql
@@ -85,8 +85,8 @@ Requer MySQL 8.0 ou superior. Criar triggers exige permissão de `SUPER` quando 
 │   ├── 03_views.sql
 │   ├── 04_procedures_triggers.sql
 │   └── fix_trigger_status_veiculo.sql
-└── queries/
+└── queries/'''
 
 ## Autor
-Geniedson Moura
-https://linkedin.com/in/geniedson
+
+Geniedson Moura · [LinkedIn](https://linkedin.com/in/geniedson)
